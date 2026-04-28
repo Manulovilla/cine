@@ -1,0 +1,175 @@
+header{
+    background-color: rgb(221, 196, 171);
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    
+}
+
+img{
+    display: flex;
+    justify-content: flex-start;
+  
+    
+}
+
+header > img{
+    width: 210px;
+} 
+
+.secciones{
+    display: flex;
+    justify-content: space-evenly;
+    width: 75%;
+    padding-bottom: 10px;
+    
+
+}
+
+a:hover{
+    background-color: rgb(255, 174, 0);
+    
+    
+}
+
+a{
+    color: black;
+    font-family:'Courier New', Courier, monospace;
+
+}
+
+.logos{
+    display: flex;
+    margin: 5px;
+   
+}
+
+.logos img{
+    display:flex;
+    justify-content: space-between;
+    width: 30px;
+}
+
+h3{
+    font-family:'Courier New', Courier, monospace;
+    padding: 16px;
+    margin: 0px;
+}
+
+.bloque1{
+width: 60%;
+
+}
+
+.tarjeta{
+    display: flex;
+    border: 3px solid black;
+    background-color: rgb(235, 194, 128);
+    margin-bottom: 25px;
+    box-shadow: 11px 10px 15px black;
+    margin-left: 25px;
+    
+
+}
+
+.foto img{
+    width: 200px;
+    height: 100%;
+    mask-image: linear-gradient(to right, black 95%, transparent 100%);
+    
+}
+
+.bloque2{
+    width: 63%;
+    background-color:   rgb(235, 194, 128);
+    border: 3px solid black;
+    margin-top: 0px;
+    margin-left: 100px; 
+    margin-right:50px; 
+    box-shadow: 11px 10px 15px black;
+}
+
+.bloque2 h3{
+    font-family: serif;
+    font-size: xx-large;
+    text-align: center;
+
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    background-image: url(fotos/film2.jpg);
+    
+}
+
+ul{
+    list-style-type: none;
+    
+}
+
+.padding{
+    padding: 11px;
+    
+}
+
+.bloque2 div{
+
+    font-size:x-large;
+}
+
+.bloque1 h3{
+    color: white;
+    font-size: xx-large;
+
+}
+
+li::before{
+    content: "🎬";
+    
+
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    padding-top: 108px;
+
+}
+    
+.bloque3{
+
+    width: 63%;
+    height: 42%;
+    background-color:   rgb(235, 194, 128);
+    border: 3px solid black;
+    margin-top: 27px;
+    margin-left:100px;
+    margin-right:50px;
+    box-shadow: 11px 10px 15px black;
+}
+
+.bloque3 h3{
+    font-family: serif;
+    font-size: xx-large;
+    text-align: center;
+
+}
+
+.bloque3 div{
+    font-size:x-large;
+
+
+}
+
+li{
+    margin-bottom: 15px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    font-family:'Courier New', Courier, monospace;
+    background-color: rgb(221, 196, 171);
+}
+
